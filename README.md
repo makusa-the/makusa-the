@@ -1,183 +1,113 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a3a5c,100:0d1117&height=200&section=header&text=Innocent%20Makusa&fontSize=48&fontColor=58a6ff&fontAlignY=38&desc=Transmission%20Engineer%20%E2%80%A2%20Full-Stack%20Developer%20%E2%80%A2%20Telecom%20Engineer&descAlignY=58&descSize=16&descColor=8b949e" />
+# Innocent Makusa
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Building+systems+at+the+edge+of+networks+%26+software;Telecom+infrastructure+%2B+modern+web+platforms;From+microwave+links+to+microservices)](https://git.io/typing-svg)
+### TRANSMISSION ENGINEER&nbsp; × &nbsp;FULL-STACK DEVELOPER
+
+<img alt="Building systems across networks and software" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1500&color=58A6FF&center=true&vCenter=true&width=620&lines=Connecting+physical+networks+to+digital+products;From+microwave+links+to+modern+web+platforms;Engineering+reliable+systems%2C+end+to+end" />
 
 <p>
   <a href="https://linkedin.com/in/innmak">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:innocent@mak8ent.com">
-    <img src="https://img.shields.io/badge/Email-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white" />
+    <img alt="Email Innocent" src="https://img.shields.io/badge/Email-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white" />
   </a>
-  <a href="https://mak8ent.com/~/innocent">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=google-chrome&logoColor=white" />
+  <a href="https://innocent.mak8ent.com">
+    <img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=google-chrome&logoColor=white" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=makusa-the&style=for-the-badge&color=1a3a5c&label=PROFILE+VIEWS" />
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=makusa-the&style=for-the-badge&color=1a3a5c&label=PROFILE+VIEWS" />
 </p>
 
 </div>
 
 ---
 
-## 👋 Hey, I'm Innocent
+## 👋 A little about me
 
-I'm a **Transmission Engineer** and **Full-Stack Developer** based in 📍 Lusaka, Zambia 🇿🇲 — working across the intersection of **telecommunications networks** and **modern web platforms**.
+I'm a **Transmission Engineer** and **Full-Stack Developer** based in **Lusaka, Zambia**. I work across telecommunications infrastructure and web development, bringing a systems-minded approach to building reliable, useful technology.
 
-By day I keep networks alive and optimize transmission infrastructure. By night (and often by day too) I build scalable, resilient web systems. I care deeply about the full stack — from the physical layer up to the API layer.
+My work spans network operations and transmission systems through to APIs, databases, and user-facing applications.
 
-> *"The best engineers understand both the wire and the code that runs on it."*
+<table>
+  <tr>
+    <td align="center" width="33%"><strong>📡 NETWORKS</strong><br/><sub>Transmission · Microwave · IP</sub></td>
+    <td align="center" width="33%"><strong>🧩 SOFTWARE</strong><br/><sub>Web apps · APIs · Databases</sub></td>
+    <td align="center" width="33%"><strong>🌱 EXPLORING</strong><br/><sub>Cloud · AI · Automation</sub></td>
+  </tr>
+</table>
 
----
-
-## 🚀 What I'm Up To
-
-| Area | Details |
-|---|---|
-| 🔭 Building | Cloud-native platforms, telecom infrastructure tooling, modern web systems |
-| 🎓 Studying | HCIA · CCNA · Network Security · Cloud Engineering |
-| 💡 Exploring | AI-powered applications, workflow automation, network programmability |
-| 🤝 Open to | Impactful software and infrastructure collaborations |
-| ⚡ Driven by | Systems that are technically efficient *and* genuinely useful |
+> **Currently learning:** HCIA, CCNA, network security, and cloud engineering<br/>
+> **Open to:** Collaborations on practical software and infrastructure projects
 
 ---
 
 ## 🛠️ Tech Stack
 
-**Frontend**
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-
-**Backend**
-
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-
-**Databases**
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-07405E?style=flat-square&logo=sqlite&logoColor=white)
-
-**DevOps & Infrastructure**
-
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=github-actions&logoColor=white)
-
-**Telecommunications & Networking**
-
-![Networking](https://img.shields.io/badge/IP_Networking-1a3a5c?style=flat-square&logo=cisco&logoColor=white)
-![Huawei](https://img.shields.io/badge/Huawei_Technologies-CF0A2C?style=flat-square&logo=huawei&logoColor=white)
-![Microwave](https://img.shields.io/badge/Microwave_Systems-0d4f3c?style=flat-square&logo=antenna&logoColor=white)
-![Transmission](https://img.shields.io/badge/Transmission_Networks-2c3e50?style=flat-square&logoColor=white)
-
-**Currently Exploring**
-
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=FF9900)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoft-azure&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![AI/ML](https://img.shields.io/badge/AI_Integration-412991?style=flat-square&logo=openai&logoColor=white)
-![Network Automation](https://img.shields.io/badge/Network_Automation-FF6F00?style=flat-square&logo=ansible&logoColor=white)
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats-one-bice.vercel.app/api?username=makusa-the&show_icons=true&theme=github_dark&hide_border=true&count_private=true&include_all_commits=true&title_color=58a6ff&icon_color=58a6ff&cache_seconds=3600" />
-  <img height="180em" src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=makusa-the&layout=compact&theme=github_dark&hide_border=true&title_color=58a6ff&langs_count=8&cache_seconds=3600" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=makusa-the&theme=github-dark-blue&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=makusa-the&theme=github-compact&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff&hide_border=true" />
-</div>
-
----
-
-## 🎯 Current Focus
-
-```ts
-const innocent = {
-  role: "Transmission Engineer + Full-Stack Developer",
-  location: "Lusaka, Zambia 🇿🇲",
-
-  certifications: ["HCIA", "CCNA", "CompTIA A+"],
-
-  techDomains: {
-    networking: ["Transmission Systems", "Microwave Links", "IP Networking", "Huawei NMS"],
-    webDev:     ["React / Next.js", "Laravel", "Node.js", "PostgreSQL"],
-    devOps:     ["Docker", "Linux", "CI/CD", "Nginx"],
-    learning:   ["AWS", "Azure", "Kubernetes", "AI Integration", "Network Automation"],
-  },
-
-  currentlyBuilding: [
-    "Scalable web platforms with modern architecture",
-    "Automation tooling for network operations",
-    "Infrastructure-driven full-stack applications",
-  ],
-
-  mission: "Building reliable systems that connect people, networks, and technology.",
-} as const;
-```
-
----
-
-## 🌍 Domains I Work In
-
 <table>
   <tr>
-    <td align="center" width="33%">
-      <strong>📡 Telecom & Transmission</strong><br/>
-      <sub>Microwave systems, transmission networks, network operations, Huawei technologies, fault management</sub>
+    <td width="50%" valign="top">
+      <strong>WEB & MOBILE</strong><br/><br/>
+      <img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+      <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+      <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+      <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" />
+      <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+      <img alt="Flutter" src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
     </td>
-    <td align="center" width="33%">
-      <strong>🖥️ Full-Stack Development</strong><br/>
-      <sub>React, Next.js, Laravel, Node.js, REST APIs, database design, system architecture</sub>
-    </td>
-    <td align="center" width="33%">
-      <strong>☁️ Cloud & DevOps</strong><br/>
-      <sub>Linux administration, Docker, CI/CD pipelines, Nginx, cloud-native infrastructure</sub>
+    <td width="50%" valign="top">
+      <strong>BACKEND & LANGUAGES</strong><br/><br/>
+      <img alt="Laravel" src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
+      <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" />
+      <img alt="Express.js" src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" />
+      <img alt="PHP" src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
+      <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+      <img alt="Rust" src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" />
+      <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
     </td>
   </tr>
   <tr>
-    <td align="center" width="33%">
-      <strong>🔐 Network Security</strong><br/>
-      <sub>Network hardening, access control, security monitoring, threat analysis</sub>
+    <td width="50%" valign="top">
+      <strong>DATA & PLATFORM</strong><br/><br/>
+      <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+      <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" />
+      <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white" />
+      <img alt="SQLite" src="https://img.shields.io/badge/SQLite-07405E?style=flat-square&logo=sqlite&logoColor=white" />
+      <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
+      <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+      <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+      <img alt="Nginx" src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" />
+      <img alt="CI/CD" src="https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=github-actions&logoColor=white" />
     </td>
-    <td align="center" width="33%">
-      <strong>🤖 AI & Automation</strong><br/>
-      <sub>AI-powered applications, workflow automation, network programmability, scripting</sub>
-    </td>
-    <td align="center" width="33%">
-      <strong>🌐 Digital Infrastructure</strong><br/>
-      <sub>End-to-end infrastructure design, connectivity solutions, system reliability</sub>
+    <td width="50%" valign="top">
+      <strong>NETWORKS & EXPLORING</strong><br/><br/>
+      <img alt="IP Networking" src="https://img.shields.io/badge/IP_Networking-1a3a5c?style=flat-square&logo=cisco&logoColor=white" />
+      <img alt="Huawei" src="https://img.shields.io/badge/Huawei_Technologies-CF0A2C?style=flat-square&logo=huawei&logoColor=white" />
+      <img alt="Microwave Systems" src="https://img.shields.io/badge/Microwave_Systems-0d4f3c?style=flat-square&logo=antenna&logoColor=white" />
+      <img alt="Transmission Networks" src="https://img.shields.io/badge/Transmission_Networks-2c3e50?style=flat-square&logoColor=white" />
+      <img alt="AWS" src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=FF9900" />
+      <img alt="Azure" src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoft-azure&logoColor=white" />
+      <img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" />
+      <img alt="AI integration" src="https://img.shields.io/badge/AI_Integration-412991?style=flat-square&logo=openai&logoColor=white" />
+      <img alt="Network Automation" src="https://img.shields.io/badge/Network_Automation-FF6F00?style=flat-square&logo=ansible&logoColor=white" />
     </td>
   </tr>
 </table>
 
 ---
 
+## 📈 On GitHub
+
+<div align="center">
+  <a href="https://github.com/makusa-the">
+    <img alt="GitHub contribution streak for makusa-the" src="https://github-readme-streak-stats.herokuapp.com/?user=makusa-the&theme=github-dark-blue&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff" />
+  </a>
+</div>
+
+---
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a3a5c,100:0d1117&height=120&section=footer&fontSize=14&fontColor=8b949e" />
-
-**Engineering reliable systems across networks and software.**
+*Good systems connect more than devices — they connect people to what they need.*
 
 </div>
