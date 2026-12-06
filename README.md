@@ -23,22 +23,24 @@
 
 ---
 
-## 👋 A little about me
+## 👋 Where signal meets software
 
-I'm a **Transmission Engineer** and **Full-Stack Developer** based in **Lusaka, Zambia**. I work across telecommunications infrastructure and web development, bringing a systems-minded approach to building reliable, useful technology.
+I like working on both sides of the connection: **following a signal through the network** and **building software that makes technology useful to people**. I’m a Transmission Engineer and Full-Stack Developer based in **Lusaka, Zambia**.
 
-My work spans network operations and transmission systems through to APIs, databases, and user-facing applications.
+<p align="center">
+  <strong>📡 FIELD</strong> &nbsp; → &nbsp; <strong>🧠 SYSTEMS</strong> &nbsp; → &nbsp; <strong>💻 SOFTWARE</strong>
+</p>
 
 <table>
   <tr>
-    <td align="center" width="33%"><strong>📡 NETWORKS</strong><br/><sub>Transmission · Microwave · IP</sub></td>
-    <td align="center" width="33%"><strong>🧩 SOFTWARE</strong><br/><sub>Web apps · APIs · Databases</sub></td>
-    <td align="center" width="33%"><strong>🌱 EXPLORING</strong><br/><sub>Cloud · AI · Automation</sub></td>
+    <td width="50%" valign="top"><strong>📶 OUT IN THE FIELD</strong><br/><sub>Transmission networks, microwave links, IP networking, and operations.</sub></td>
+    <td width="50%" valign="top"><strong>🛠️ AT THE KEYBOARD</strong><br/><sub>Web platforms, APIs, databases, and tools for real-world systems.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><strong>🌱 CURRENTLY LEARNING</strong><br/><sub>HCIA · CCNA · Network security · Cloud engineering</sub></td>
+    <td width="50%" valign="top"><strong>🤝 OPEN CHANNEL</strong><br/><sub>Always glad to connect on practical software and infrastructure projects.</sub></td>
   </tr>
 </table>
-
-> **Currently learning:** HCIA, CCNA, network security, and cloud engineering<br/>
-> **Open to:** Collaborations on practical software and infrastructure projects
 
 ---
 
